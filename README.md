@@ -4,6 +4,8 @@ Nieuwe TOPdesk-tickets worden binnen ongeveer een minuut automatisch **gecategor
 
 De hele oplossing is **één n8n-workflow** met 14 nodes. Er is geen aparte server, database of agent nodig.
 
+![TOPdesk-AI-intake-Workflow Banner](TOPdesk-AI-intake-Workflow.png)
+
 ## Inhoudsopgave
 
 1. [Inleiding en uitgangspunten](#1-inleiding-en-uitgangspunten)
